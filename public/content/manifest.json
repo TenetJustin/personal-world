@@ -1,7 +1,7 @@
 {
   "format": "personal-world-published",
   "version": 1,
-  "publishedAt": "2026-12-09T07:26:01.581Z",
+  "publishedAt": "2026-12-09T07:29:44.539Z",
   "records": [
     {
       "id": "2a38310a-218f-48bd-a166-e8b5c77ed007",
@@ -93,7 +93,7 @@
       "tags": "DeepSeek · 飞书 Bot · AI 工作流",
       "url": "",
       "createdAt": "2026-12-09T07:05:46.960Z",
-      "updatedAt": "2026-12-09T07:05:46.960Z",
+      "updatedAt": "2026-12-09T07:29:44.539Z",
       "category": "AI 应用交付",
       "technology": "DeepSeek · 飞书 Bot · AI 工作流",
       "githubURL": "",
@@ -109,6 +109,35 @@
         "awards": "",
         "time": "",
         "status": "已开发并验证"
+      },
+      "images": [
+        {
+          "id": "headhunter-talent-library",
+          "name": "Headhunter · 人才库工作台",
+          "attachment": "assets/09427a8f4ce12ae519af77a3674243e49d8f863e0f028cd503b978515885a7d6.png",
+          "thumbnailData": "assets/0097eafc7983b3a6167483eabd17ea259a8f3628e1dc9d9b1829b83bc1be1b32.webp"
+        }
+      ],
+      "projectShowcase": {
+        "version": 1,
+        "galleryType": "screenshots",
+        "subtitle": "",
+        "credits": "",
+        "upstreamURL": "",
+        "coverId": "headhunter-talent-library",
+        "tarotIds": [],
+        "cycleSeconds": 36,
+        "imageNotes": [
+          {
+            "imageId": "headhunter-talent-library",
+            "title": "Headhunter · 人才库工作台",
+            "caption": "人才库列表、组合筛选和档案概览。画面中的候选人姓名、联系方式和履历资料已遮挡。",
+            "kind": "screenshot",
+            "sourceURL": "",
+            "revision": "",
+            "license": ""
+          }
+        ]
       }
     },
     {
@@ -119,7 +148,7 @@
       "tags": "三维装载 · 作业约束 · 案例验收",
       "url": "",
       "createdAt": "2026-12-09T07:05:46.960Z",
-      "updatedAt": "2026-12-09T07:26:01.581Z",
+      "updatedAt": "2026-12-09T07:29:44.539Z",
       "category": "3D 作业规划",
       "technology": "三维装载 · 作业约束 · 案例验收",
       "githubURL": "",
@@ -139,9 +168,9 @@
       "images": [
         {
           "id": "cargoflow-mac-loading-view",
-          "name": "Mac 端 · 3D 装配视窗",
-          "attachment": "assets/b750785af163d99ebe6c724d1a65c407b389837ca453531f7b6f19726343e615.webp",
-          "thumbnailData": "assets/691bf9337572ac5c2bb1ddf505d658d70a1c2eb2d7b2b307c7c437da8f56f31f.webp"
+          "name": "Mac 端 · 3D 装配界面",
+          "attachment": "assets/224846b26b73e27586f17679476ea7ac192533c026409eb5afd60cea8ca87318.png",
+          "thumbnailData": "assets/4309d818335765219b3ad42eabb2fcfa39e5d35402a51633933f090393f66a52.webp"
         }
       ],
       "projectShowcase": {
@@ -156,8 +185,8 @@
         "imageNotes": [
           {
             "imageId": "cargoflow-mac-loading-view",
-            "title": "Mac 端 · 3D 装配视窗",
-            "caption": "CargoFlow Mac 端 v1.7.2 实机截图节选，展示货物在集装箱中的三维排布。",
+            "title": "Mac 端 · 3D 装配界面",
+            "caption": "CargoFlow Mac 端 v1.7.2 完整实机截图。左侧是装配参数，右侧是货物的三维排布。",
             "kind": "screenshot",
             "sourceURL": "",
             "revision": "1.7.2",

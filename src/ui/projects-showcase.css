@@ -128,6 +128,16 @@
 .project-card:hover .project-card-cover > img {
   transform: scale(1.025);
 }
+.project-card:is(
+    [data-project-id="project-cargoflow"],
+    [data-project-id="project-headhunter"]
+  )
+  .project-card-cover
+  > img {
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
 .project-card-open {
   position: absolute;
   right: 15px;

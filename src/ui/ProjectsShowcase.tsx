@@ -358,7 +358,11 @@ export function ProjectsShowcase({
           </section>
           <div className="project-card-grid">
             {list.map((entry, index) => (
-              <article className="project-card" key={entry.id}>
+              <article
+                className="project-card"
+                data-project-id={entry.id}
+                key={entry.id}
+              >
                 <button
                   className="project-card-cover"
                   onClick={() => onSelect(entry.id)}
