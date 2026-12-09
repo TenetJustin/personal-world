@@ -1,19 +1,159 @@
 {
   "format": "personal-world-published",
   "version": 1,
-  "publishedAt": "2026-10-26T12:55:00.000Z",
+  "publishedAt": "2026-12-09T07:05:46.960Z",
   "records": [
     {
       "id": "2a38310a-218f-48bd-a166-e8b5c77ed007",
       "kind": "notes",
       "title": "你好，我是 Freddie 椰子",
-      "body": "欢迎你！我目前在上海读物理海洋学，今年7月才开始真正接触AI，现在在上海一家企业做FDE方向的实习。\n\n## 我在探索什么\n\n我希望从真实的问题出发，在学习与实践中不断积累经验。除了技术实现，我也关注产品为什么值得做、谁会使用，以及怎样让一个想法成为清楚、可用的产品。\n\n我正在投入的方向包括：\n\n- **产品设计与需求分析**：理解问题、梳理需求，把想法转化为产品方案。\n- **AI 应用集成**：探索 AI 能力如何融入具体的使用场景。\n- **全栈原型开发**：用快速原型验证想法，让构思先变成可以使用的体验。\n\n## 技术之外\n\nENFJ，喜欢认识不同背景的人，也想尽可能多地吸收各个领域的知识。这里会慢慢收集我的文字、生活影像与作品。\n\n如果你也喜欢 AI、独立开发，或对海洋与跨学科探索感兴趣，欢迎交流。\n",
+      "body": "你好，我是李泽由，也可以叫我 Freddy。我是上海海洋大学 2028 届海洋科学本科生，方向是物理海洋学，大二时在复旦大学辅修过金融。2026 年 7 月开始系统接触 AI，现在在做 AI 应用的 FDE 实习，独立开发并验证招聘工作台和飞书 Bot。\n\n## 从现场理解需求\n\n做 FDE 的过程中，我接触过产业用地业务，也和一家紧固件工厂直接沟通。这段经历让我体会到，厘清客户的真实需求是最重要的一步。完成工厂的整体架构分析后，我把问题聚焦到热处理环节，正在梳理工单批次、工序衔接和交期怎么统筹。\n\n## 我怎么做事\n\n面对陌生业务或工具，我习惯先把已知条件和待确认的问题列出来，主动查资料、做验证，再把判断依据和下一步讲清楚。我会用 Python 处理数据，用 React 和 TypeScript 做业务界面，把大模型和业务 API 接入 Agent 工作流，再设计用例核对实际结果。我也关心使用者能不能顺畅完成任务，以及这个方案能给业务带来什么变化。\n\n## 技术之外\n\n我喜欢认识不同背景的人，也希望成为一个通识者，持续尝试新事物、学习不同领域的知识，并把学到的方法用到真实问题里。这里会收集我的文字、生活影像和作品。",
       "tags": "关于我, AI, 物理海洋学, 独立开发",
       "url": "",
       "createdAt": "2026-10-26T06:09:54.190Z",
-      "updatedAt": "2026-10-26T12:36:48.000Z",
+      "updatedAt": "2026-12-09T07:05:46.960Z",
       "category": "关于我",
       "sortOrder": 0
+    },
+    {
+      "id": "project-dixu",
+      "kind": "projects",
+      "title": "地序 · 产业用地「一块地一本账」",
+      "body": "以宗地为主键，把各表中的进度、业务节点、责任岗位和来源材料汇到一份台账。演示中的虚构宗地 YQ-90-01 卡在「收储前检测」。打开「计算与原文」，可以核对该节点的工期、责任岗位和来源记录，再理解它对计划挂牌日期的影响。",
+      "tags": "业务规则 · 宗地台账 · 流程验收",
+      "url": "",
+      "createdAt": "2026-12-09T07:05:46.960Z",
+      "updatedAt": "2026-12-09T07:05:46.960Z",
+      "category": "业务工作台",
+      "technology": "业务规则 · 宗地台账 · 流程验收",
+      "githubURL": "https://github.com/TenetJustin/dixu-land-workbench",
+      "demoURL": "",
+      "sortOrder": -3,
+      "projectDetails": {
+        "summaryZH": "把宗地进度、挂牌卡点和源材料放到同一份可追溯台账。",
+        "summaryEN": "",
+        "problem": "同一宗地的审批、供地与招商材料分散在多份表格里，经办人需要逐项核对当前卡点、责任人和日期依据。",
+        "contribution": "梳理跨表宗地归并、审批时限和关键路径，定义人工确认与入账流程，完成业务案例验证。",
+        "features": "- 把 18 个审批节点的依赖、时限与挂牌卡点落实到台账字段。\n- 用纪要和离线转写形成待确认事实，人工核对后入账，并可回查原文。\n- 支持宗地建档、进度预测和招商比选。",
+        "results": "完成建档、进度预测和招商比选的案例验证，项目通过 122 项自动化测试。本站截图使用公开项目中的虚构宗地样例。",
+        "awards": "",
+        "time": "",
+        "status": "完成业务案例验证"
+      },
+      "images": [
+        {
+          "id": "dixu-ledger",
+          "name": "宗地档案与进度",
+          "attachment": "assets/63a952a9ca0e9eff11e1b7eb415404b1db838fd7211d3d09e469fea5c703c063.webp",
+          "thumbnailData": "assets/e616d84e34cec171fb959ebd5b6c773f4761950e587414eb100818f888f2dc7e.webp"
+        },
+        {
+          "id": "dixu-evidence",
+          "name": "计算与原文追溯",
+          "attachment": "assets/a8fe4d7e004c67ca148c99397282e9ce47ce8d1ef6a10224623d750957a2483d.webp",
+          "thumbnailData": "assets/9cb4de38719b3a8e6e5a9663dccf8dd1296aebc15ccd1c25162d53a7e25be9df.webp"
+        }
+      ],
+      "projectShowcase": {
+        "version": 1,
+        "galleryType": "screenshots",
+        "subtitle": "一宗地的关键路径和证据",
+        "credits": "",
+        "upstreamURL": "",
+        "coverId": "dixu-ledger",
+        "tarotIds": [],
+        "cycleSeconds": 36,
+        "imageNotes": [
+          {
+            "imageId": "dixu-ledger",
+            "title": "宗地档案与进度",
+            "caption": "虚构宗地的台账、节点状态和预计日期。",
+            "kind": "screenshot",
+            "sourceURL": "https://github.com/TenetJustin/dixu-land-workbench",
+            "revision": "公开练习工作区",
+            "license": ""
+          },
+          {
+            "imageId": "dixu-evidence",
+            "title": "计算与原文追溯",
+            "caption": "展开计算依据，查看责任岗位、工期和来源记录。",
+            "kind": "screenshot",
+            "sourceURL": "https://github.com/TenetJustin/dixu-land-workbench",
+            "revision": "公开练习工作区",
+            "license": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-headhunter",
+      "kind": "projects",
+      "title": "Headhunter · AI 招聘工作台与具身智能人才 Mapping",
+      "body": "招聘顾问可以在飞书中录入岗位要求、补充筛选条件并检索候选人。查看匹配依据后，可以整理招聘纪要、创建待办和设置回访提醒。跟进内容经过确认后写回人才档案，也可以从飞书查回记录。",
+      "tags": "DeepSeek · 飞书 Bot · AI 工作流",
+      "url": "",
+      "createdAt": "2026-12-09T07:05:46.960Z",
+      "updatedAt": "2026-12-09T07:05:46.960Z",
+      "category": "AI 应用交付",
+      "technology": "DeepSeek · 飞书 Bot · AI 工作流",
+      "githubURL": "",
+      "demoURL": "",
+      "sortOrder": -2,
+      "projectDetails": {
+        "summaryZH": "把岗位需求、人才寻访和招聘跟进串进同一个工作流。",
+        "summaryEN": "",
+        "problem": "招聘信息分散在聊天、档案和不同的跟进记录中，换人接手时需要重新查找岗位要求和此前的沟通进度。",
+        "contribution": "独立开发并验证基于 DeepSeek 的飞书 Bot，搭建具身智能招聘工作台和可追溯的人才档案。",
+        "features": "- 岗位需求录入、候选人检索与匹配依据查看。\n- 纪要整理、待办生成、回访提醒与确认后写回。\n- 按具身智能 10 类方向筛选，查看与岗位要求相关的经历和交付依据。",
+        "results": "人才库收录约 1,200 份档案。已验证招聘跟进记录从飞书确认写回、再从飞书查询的流程。",
+        "awards": "",
+        "time": "",
+        "status": "已开发并验证"
+      }
+    },
+    {
+      "id": "project-cargoflow",
+      "kind": "projects",
+      "title": "CargoFlow 载方 · 复杂货物 3D 装载与多站作业规划",
+      "body": "把一份 Excel 货单转成可逐站复核的装载方案和操作步骤。如果当前要卸的货物被挡住，作业流程需要明确哪些货物先临移、如何回装，以及遇到异常时怎么重新计算。",
+      "tags": "三维装载 · 作业约束 · 案例验收",
+      "url": "",
+      "createdAt": "2026-12-09T07:05:46.960Z",
+      "updatedAt": "2026-12-09T07:05:46.960Z",
+      "category": "3D 作业规划",
+      "technology": "三维装载 · 作业约束 · 案例验收",
+      "githubURL": "",
+      "demoURL": "",
+      "sortOrder": -1,
+      "projectDetails": {
+        "summaryZH": "针对异构工程货混装与多站取送的三维装载和作业规划。",
+        "summaryEN": "",
+        "problem": "货物放得进集装箱只是装载条件之一。多站取送还要满足碰撞、承托、堆叠和途中卸货顺序的约束。",
+        "contribution": "梳理一线作业规则和异常流程，推进 Mac 端与网页端的需求与验收，逐站复核装载结果和操作步骤。",
+        "features": "- 明确框梁空腔、碰撞、承托与堆叠约束。\n- 梳理从 Excel 货单导入到逐站取送的操作。\n- 定义临移、回装和异常重算的交互。",
+        "results": "工程货单案例验证了 1,371 件货物、11 个集装箱、零遗漏，并逐站复核了装载方案与作业步骤。",
+        "awards": "",
+        "time": "",
+        "status": "完成工程货单案例验收"
+      }
+    },
+    {
+      "id": "resume-freddy-lee",
+      "kind": "resume",
+      "title": "李泽由 · Freddy Lee",
+      "body": "",
+      "tags": "FDE · AI 应用 · 物理海洋学",
+      "url": "",
+      "createdAt": "2026-12-09T07:05:46.960Z",
+      "updatedAt": "2026-12-09T07:05:46.960Z",
+      "resume": {
+        "profile": "关注从真实需求出发的 AI 应用交付，擅长把一线人员的判断依据和常见异常拆成流程规则、数据字段和验收用例。",
+        "education": "- 上海海洋大学 · 海洋科学本科（物理海洋学方向），2028 届。\n- 大二期间在复旦大学辅修金融。",
+        "experience": "- **AI 应用 FDE 实习** · 独立开发并验证招聘工作台及飞书 Bot。\n- **产业用地实践** · 梳理宗地台账、报批供地和招商比选流程。\n- **紧固件工厂 AI 优化实践** · 完成整体架构分析，正在推进热处理环节的排程梳理，关注工单批次、工序衔接和交期。",
+        "projects": "- **地序** · 把 18 个审批节点的依赖与时限转成可回查台账，项目通过 122 项自动化测试。\n- **Headhunter** · 开发飞书 Bot，连接岗位需求、人才检索、跟进确认、写回与回读。\n- **CargoFlow 载方** · 梳理复杂货物装载与多站作业规则，推进桌面端及网页端案例验收。\n- **CityOS Flood** · 对潮位观测做质控，设计深圳暴雨内涝情景推演和地图交互。\n- **CourtCast** · 开发比赛视频分析、AI 讲解片和交互战术复盘。\n- **MindCare AI** · 开发多模态陪伴及自助工具，设计并开发像素叙事游戏《拾光：遇见内心的自己》。\n\n### 科研\n- **北极中尺度涡** · 论文第二作者，处理 GLORYS12V1 数据并分析中尺度涡特征。\n- **巴伦支海海温与海洋热浪** · 构建历史事件目录与 7 天海温预测基线。\n- **NDBC 海况实验室** · 用浮标实测谱对照 ITTC 1978 与 JONSWAP，并以 Three.js 展示频谱和测点高程。[在线实验台](https://tenetjustin.github.io/ndbc-wave-studio/#direction)\n- **枸杞岛贻贝养殖水质** · 结合资料和实地调查形成海洋环境调研报告。",
+        "skills": "Python 数据处理 · React / TypeScript 业务界面 · Three.js 科学可视化 · 大模型与业务 API 集成 · Agent 工作流联调 · 业务验收",
+        "awards": "- 冠军 · CITY OS 产品型 CEO 黑客松挑战赛\n- 铜奖 · NBA × AWS Hackathon\n- 第二名 · 微距 AI 黑客松 PRO 赛道\n- 三等奖 · ClawHunt 黑客松"
+      }
     },
     {
       "id": "project-cityos",

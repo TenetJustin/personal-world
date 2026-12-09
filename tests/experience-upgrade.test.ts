@@ -69,9 +69,8 @@ test("the published introduction uses the owner's updated wording", async () => 
     (entry: { kind: string }) => entry.kind === "notes",
   );
   assert.ok(intro);
-  assert.match(
-    intro.body,
-    /^欢迎你！我目前在上海读物理海洋学，今年7月才开始真正接触AI，现在在上海一家企业做FDE方向的实习。/,
-  );
-  assert.doesNotMatch(intro.body, /我的兴趣连接着物理海洋学/);
+  assert.match(intro.body, /李泽由.*Freddy/);
+  assert.match(intro.body, /上海海洋大学 2028 届海洋科学本科生/);
+  assert.match(intro.body, /AI 应用的 FDE 实习/);
+  assert.match(intro.body, /厘清客户的真实需求/);
 });
